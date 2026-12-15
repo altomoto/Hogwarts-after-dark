@@ -1,5 +1,5 @@
-# Hogwarts-after-dark
-Castle Roaming
+# Hogwarts After Dark
+
 Explore Hogwarts and the surrounding Highlands on foot or by broom. The scene uses Three.js, procedural models and textures, and music synthesized in web workers. Vite builds the static site.
 
 ## Run locally
